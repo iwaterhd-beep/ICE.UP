@@ -34,6 +34,8 @@
     "lib/**/*.tsx",
     "stores/**/*.ts",
     "stores/**/*.tsx",
+    "remotion/**/*.ts",
+    "remotion/**/*.tsx",
     "*.ts",
     "*.mts",
     ".next/types/**/*.ts",
