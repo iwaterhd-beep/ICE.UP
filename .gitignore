@@ -19,6 +19,9 @@
 /.next/
 /out/
 
+# remotion
+/remotion-out/
+
 # production
 /build
 
